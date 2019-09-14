@@ -3,9 +3,9 @@
 
 1. Yo como cliente quiero ser capaz de interactuar con una interfaz gráfica sencilla.
 
-2. Yo como cliente quiero ser capaz de arrastrar y conectar compuertas lógicas.
+2. Yo como cliente quiero ser capaz de escoger compuertas lógicas y arrastrarlas a un workspace.
 
-3. Yo como cliente quiero poder conectar la salida de una compuerta con la entrada de otra.
+3. Yo como cliente quiero poder conectar la salida de compuertas lógicas con la entrada de otras compuertas.
 
 4. Yo como cliente quiero ver las entradas y salidas etiquetadas con un número.
 
