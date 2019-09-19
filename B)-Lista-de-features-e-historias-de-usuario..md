@@ -26,7 +26,7 @@
 7
 
 ### Calcular resultados
-6
+6,8
 
 ### GUI
 1,4,5
