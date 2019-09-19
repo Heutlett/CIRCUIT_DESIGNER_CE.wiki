@@ -50,8 +50,8 @@ Esta clase se puede considerar una estructura debido a que almacena una gran can
 
 **calculate():** este método es el más importante, ya que hace el cálculo de resultado de su salida según sus entradas, este simplemente consiste en revisar los valores de sus entradas y según el tipo de compuerta que sea se asigna un valor a su atributo value (1 para true, 0 para false). Este algoritmo esta codificado de forma que funcione con otro algoritmo que se encuentra en la clase Model la cual posee otro calculate() recursivo y la lista de compuertas, de esta forma irá llamando a los calculate() de cada compuerta recursivamente hasta llegar al inicio y se devolverá resolviendo aquellas que dependian de otras compuertas anteriores (entradas), este algoritmo se detalla en el apartado E) Descripción detallada de los algoritmos utilizados.
 
-#Line
+# Line
 
-#Model
+# Model
 
-#WorkspacePanel
+# WorkspacePanel
