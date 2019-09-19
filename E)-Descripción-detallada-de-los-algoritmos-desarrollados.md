@@ -21,3 +21,11 @@ Si la nueva compuerta creada se suelta fuera de los limites del workspace esta s
 # Generar las diferentes iteraciones según la cantidad de entradas para la tabla resultante.
 
 # Calcular los resultados de las salidas
+
+# Borrado de compuertas y lineas
+
+# Conexión entre compuertas
+
+# Trazado de lineas
+
+# Inserción de valores a las entradas
