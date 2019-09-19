@@ -1,1 +1,1 @@
-x
+Los bugs encontrados y solucionados se encuentran en la lista de Issues, con la etiqueta "bug".
