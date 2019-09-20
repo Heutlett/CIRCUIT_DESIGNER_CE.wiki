@@ -129,3 +129,4 @@ Este algoritmo se realizó de manera sencilla, con un botón en la ventana _Con 
 
 # Guardado de circuitos para ser utilizazados después
 
+Para esta caracteristica se utilizan archivos XML en los cuales se guardan todas las compuertas que se encuentran en el panel y se quieren guardar, y también se guardan las lineas. Para guardar estos modelos se debe presionar el botón guardar circuito y para accederlos se debe presionar el botón recuperar circuito. Si el usuario hace click en recuperar circuito se le mostrará un listado de los circuitos disponibles con su nombre respectivo, y al hacer click sobre ellos se ubicaran en el centro del panel pero no se soltarán en esa localización hasta que el usuario de click, de esta manera se evita que se sobrepongan circuitos sobre otros.
