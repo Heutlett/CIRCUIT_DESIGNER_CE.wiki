@@ -4,7 +4,7 @@ En esta Wiki se agregará toda la documentación necesaria para dar un seguimien
 
 Estudiante: Carlos Adrián Araya Ramírez.
 
-Carnet: 2018319701
+Carné: 2018319701
 
 Profesor: Isaac Ramírez Herrera.
 
