@@ -11,9 +11,9 @@
 
 5. Yo como cliente quiero que todas las lineas tenga un color aleatorio.
 
-6. Yo como cliente quiero ver la tablas de verdad resultantes de los circuitos que voy a crear.
+6. Yo como cliente quiero ver las tablas de verdad resultantes de los circuitos que voy a crear.
 
-7. Yo como cliente quiero poder guardar mis modelos de circuitos para usarlos .
+7. Yo como cliente quiero poder guardar mis modelos de circuitos para usarlos.
 
 8. Yo como cliente quiero ser capaz de insertar valores a las entradas de las compuertas.
 
