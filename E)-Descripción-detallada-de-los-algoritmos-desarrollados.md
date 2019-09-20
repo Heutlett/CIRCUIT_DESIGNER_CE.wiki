@@ -117,6 +117,15 @@ Este nuevo comportamiento consiste en simplemente borrar la compuerta de la list
 
 Para el trazado de lineas se sobreescribe el método _paintComponent(Graphics)_ y se trazan de la siguiente manera:
 
-Cada compuerta tiene en sus entradas y salida un label que tienen como event
+Cada compuerta tiene en sus entradas y salida un label que tienen un evento _mouseClicked()_ que al ser llamado guarda el punto de coordenadas de ese label _label.getLocation()_ en variables locales _(x1,y1)_ y queda a la espera de clickear sobre otro label (otra salida/entrada) que también guardará sus coordenadas pero en otras variables _(x2,y2)_. Cuando se clickea sobre la segunda compuerta de la conexión se le pasan estos puntos al método _paintComponent()_ y este método traza una linea _drawLine(x1, y1, x2, y2)_ y este se encargará de trazar una linea en el panel desde el punto inicial hasta el punto final. 
+
+También se utiliza el método _setColor(Color)_ junto con _Random_ para trazar las lineas con colores aleatorios.
+
+Dentro del comportamiento de estos eventos también se agrega como referencia la compuerta inicial a la compuerta final, ya sea como entrada o como salida, dependiendo de como se trace la linea.
 
 # Inserción de valores a las entradas
+
+Este algoritmo se realizó de manera sencilla, con un botón en la ventana _Con valores_ que al ser presionado activa una flag que al momento de realizar el cálculo si esta está activada le solicita al usuario que ingrese el valor de las n cantidad de entradas que existen, y se almacenan en un arreglo, posteriormente se busca en la tabla de combinaciones de valores de proposiciones y cuando coinciden marca esta fila en la tabla resultante para que el usuario sea capaz de localizar cual sería el resultado del circuito con los valores que el desea.
+
+# Guardado de circuitos para ser utilizazados después
+
