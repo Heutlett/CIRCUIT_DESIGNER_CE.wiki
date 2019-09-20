@@ -52,6 +52,41 @@ Esta clase se puede considerar una estructura debido a que almacena una gran can
 
 # Line
 
+Esta estructura es el modelo de las lineas que se trazan en el panel de la aplicación para hacer las conexiones entre las compuertas. Esta estructura solo conteniente atributos, ya que su comportamiento se implementa en el panel. (Clase WorkspacePanel). 
+
+En el apartado E) de la wiki se encuentra la explicación detallada de como se trazan estas lineas.
+
+### Los atributos de esta estructura son los siguientes:
+
+**x1, y1, x2, y2:** estas variables almacenan los el punto de inicio (x1, y1) y el punto final (x2, y2) de la linea.
+
+**tail, peak:** estas son las compuertas que conectan la linea, tail sería la compuerta que se encuentra en el inicio y peak sería la compuerta que se encuentra al final, (este orden realmente no afecta ya que las compuertas tienen diferenciados sus atributos de entrada y salida.
+
+**tailDeleteLabel,peakDeleteLabel:** estos atributos son labels que se encuentran en los extremos de la linea y tienen una "X" roja. Su función es eliminar la linea graficamente si son clickeados, y también eliminar la conexión entre las compuertas.
+
 # Model
 
-# WorkspacePanel
+Para esta clase se utiliza el patron de diseño Singleton, la razón de esta decisión es porque esta clase almacena todas las compuertas y lineas que se encuentran en el panel, por lo que no se debe instanciar más de una vez. Para la caracteristica de guardar y recuperar modelos, lo que se hará será guardar las listas que posee el modelo que se desea guardar y cuando se recuperé se agregarán todos los elementos de estas listas a las listas del modelo **único** que tiene el programa. 
+
+En esta clase también se hacen los cálculos de los resultados de la tabla a mostrar, ya que en esta clase se encuentran todas las compuertas que se han creado y se utilizarán en el cálculo.
+
+### Sus atributos son los siguientes:
+
+**gateList:** es una lista de tipo _GateLinkedList_ (se explica su comportamiento y estructura al inicio de este apartado) que almacena las compuertas que se han creado.
+
+**lineList:** es una lista que almacena las lineas de tipo _Line_ (esta también se explica en este apartado) que se han creado para conectar las compuertas.
+
+**inputList:** es una lista que almacena las entradas de las compuertas que no dependen del resultado de una operación, más bien son las que decidiran el resultado de la compuerta que las tienen como atributos de entrada. En otras palabras esta lista almacena las proposiciones iniciales que tiene el modelo actual, (i<1>, i<2>, etc). Estas compuertas se les puede asignar un valor para mostrar el resultado de la simulación para el caso especifico que se desea.
+
+**outputlist:** misma responsabilidad que la inputList pero con las compuertas que son solo de salida.
+
+### Algunos de sus métodos son los siguientes:
+
+**generateColumnNames():** este método genera un arreglo de Strings con el nombre de todas las proposiciones iniciales y todas las compuertas de salida finales, este arreglo se utilizará para nombrar las columnas de la tabla resultante.
+
+**generateTable(int):** recibe la cantidad de proposiciones que tendrá la tabla, y generará una matriz/tabla de tamaño [2**n][n*] donde cada columna será los posibles valores de cada proposición combinando las diferentes proposiciones para conseguir en cada fila una combinación diferente.
+
+**calculateEachIteration(int[][], Object[][]):** recibe la tabla/matriz que se generó en el método _generateTable(int)_ modificada con las n columnas de las proposiciones de salida y también recibe otra matriz/tabla tipo Object que es la que se utilizará para generar la tabla graficamente. Este método hace las n iteraciones necesarias para calcular todos los posibles resultados de las salidas según todas las combinaciones de valores iniciales posibles (2**n cantidad de proposiciones), en cada iteración pasará los valores de dicha combinación de valores (ejemplo de una iteración: i<1> = 0, i<2> = 1) a otro método que calculará el resultado de dicha combinación.
+
+**calculate(Object [][], int):** recibe la matriz que almacenará todos los datos de la tabla e irá llenando las columnas de resultados (o<n>).
+Para este calculo se utiliza un algoritmo recursivo que se detallará en el apartado E).
