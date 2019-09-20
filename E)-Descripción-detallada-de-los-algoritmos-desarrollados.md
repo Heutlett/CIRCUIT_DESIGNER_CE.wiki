@@ -109,8 +109,14 @@ En este caso es que se aplica la recursividad ya que nuevamente se captura con i
 
 # Borrado de compuertas y lineas
 
-# Conexión entre compuertas
+Para el borrado de compuertas se agrega un botón a la interfaz que al ser clickeado activa una bandera _eraser_ que cuando está activada cambia el comportamiento del evento MouseClicked de las labels de las compuertas.
 
-# Trazado de lineas
+Este nuevo comportamiento consiste en simplemente borrar la compuerta de la lista de compuertas, borrar las labels que muestran la imagen en pantalla de la compuerta y las lineas asociadas a esta compuerta, además también se borra la referencia a esta compuerta de las entradas/salidas de otra compuerta que tuviera una conexión con ella.
+
+# Trazado de lineas y conexión entre compuertas
+
+Para el trazado de lineas se sobreescribe el método _paintComponent(Graphics)_ y se trazan de la siguiente manera:
+
+Cada compuerta tiene en sus entradas y salida un label que tienen como event
 
 # Inserción de valores a las entradas
