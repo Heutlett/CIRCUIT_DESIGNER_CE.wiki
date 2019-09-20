@@ -84,16 +84,21 @@ En esta clase también se hacen los cálculos de los resultados de la tabla a mo
 
 **generateColumnNames():** este método genera un arreglo de Strings con el nombre de todas las proposiciones iniciales y todas las compuertas de salida finales, este arreglo se utilizará para nombrar las columnas de la tabla resultante.
 
-**generateTable(int):** recibe la cantidad de proposiciones que tendrá la tabla, y generará una matriz/tabla de tamaño [2**n][n*] donde cada columna será los posibles valores de cada proposición combinando las diferentes proposiciones para conseguir en cada fila una combinación diferente.
+**generateTable(int):** recibe la cantidad de proposiciones que tendrá la tabla, y generará una matriz/tabla de tamaño [2**n][n*] donde cada columna será los posibles valores de cada proposición combinando las diferentes proposiciones para conseguir en cada fila una combinación diferente. Este algoritmo se explicará a detalle en el apartado E)
 
 **calculateEachIteration(int[][], Object[][]):** recibe la tabla/matriz que se generó en el método _generateTable(int)_ modificada con las n columnas de las proposiciones de salida y también recibe otra matriz/tabla tipo Object que es la que se utilizará para generar la tabla graficamente. Este método hace las n iteraciones necesarias para calcular todos los posibles resultados de las salidas según todas las combinaciones de valores iniciales posibles (2**n cantidad de proposiciones), en cada iteración pasará los valores de dicha combinación de valores a otro método que calculará el resultado de dicha combinación.
 
 Ejemplo de iteraciones para 2 proposiciones: 
 
-i<1> = 1, i<2> = 1
-i<1> = 1, i<2> = 0
-i<1> = 0, i<2> = 1
-i<1> = 0, i<2> = 0 
+i<1>   i<2>
+
+1       1
+
+1       0
+
+0       1
+
+0       0
 
 **calculate(Object [][], int):** recibe la matriz que almacenará todos los datos de la tabla e irá llenando las columnas de resultados (o<n>).
 Para este calculo se utiliza un algoritmo recursivo que se detallará en el apartado E).
