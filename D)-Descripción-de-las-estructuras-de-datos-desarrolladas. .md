@@ -90,15 +90,14 @@ En esta clase también se hacen los cálculos de los resultados de la tabla a mo
 
 Ejemplo de iteraciones para 2 proposiciones: 
 
-i<1>   i<2>
+i<1> = 1, i<2> = 1
 
-1       1
+i<1> = 1, i<2> = 0
 
-1       0
+i<1> = 0, i<2> = 1
 
-0       1
+i<1> = 0, i<2> = 0
 
-0       0
 
 **calculate(Object [][], int):** recibe la matriz que almacenará todos los datos de la tabla e irá llenando las columnas de resultados (o<n>).
 Para este calculo se utiliza un algoritmo recursivo que se detallará en el apartado E).
